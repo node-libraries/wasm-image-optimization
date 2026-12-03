@@ -8,16 +8,16 @@
 		"start": "wrangler dev"
 	},
 	"devDependencies": {
-		"@cloudflare/workers-types": "^5.20260901.1",
-		"@types/emscripten": "^1.41.5",
-		"@types/react": "^19.2.18",
+		"@cloudflare/workers-types": "^5.20261201.1",
+		"@types/emscripten": "^1.41.6",
+		"@types/react": "^19.3.3",
 		"typescript": "^7.0.2",
-		"wrangler": "^4.127.1"
+		"wrangler": "^4.170.0"
 	},
 	"dependencies": {
 		"@node-libraries/semaphore": "^1.0.3",
-		"react": "^19.2.8",
-		"satori": "0.33.4",
+		"react": "^19.3.1",
+		"satori": "0.64.3",
 		"wasm-image-optimization": "workspace:*"
 	},
 	"repository": "https://github.com/SoraKumo001/cloudflare-ogp",

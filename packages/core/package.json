@@ -1,6 +1,6 @@
 {
   "name": "wasm-image-optimization",
-  "version": "2.0.13",
+  "version": "2.0.14",
   "description": "Optimize images with wasm on edge runtime",
   "type": "module",
   "main": "./dist/index.js",
@@ -86,13 +86,13 @@
     "webassembly"
   ],
   "devDependencies": {
-    "rolldown": "1.2.6",
+    "rolldown": "1.4.0",
     "typescript": "^7.0.2",
-    "vite": "8.2.2"
+    "vite": "8.4.1"
   },
   "dependencies": {
-    "commander": "15.0.0",
-    "worker-lib": "2.2.1"
+    "commander": "15.1.0",
+    "worker-lib": "2.2.3"
   },
   "repository": "https://github.com/node-libraries/wasm-image-optimization",
   "homepage": "https://github.com/node-libraries/wasm-image-optimization/tree/master/packages/core#readme"

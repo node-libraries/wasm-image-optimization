@@ -56,26 +56,8 @@ void _ZN9SkOTUtils26LocalizedStrings_NameTable18MakeForFamilyNamesERK10SkTypefac
     }
 }
 
-// ImageFilters & ColorFilters Registration
-void _Z39SkRegisterPictureImageFilterFlattenablev() {}
-void _Z39SkRegisterRuntimeImageFilterFlattenablev() {}
-void _Z41SkRegisterMagnifierImageFilterFlattenablev() {}
-
-// Filters & Effects
-void _ZN10SkDashImpl10CreateProcER12SkReadBuffer() {}
-void _ZN13SkColorMatrix13setSaturationEf() {}
-void _ZN13SkColorMatrix8setScaleEffff() {}
+// SkDashPathEffect::Make is still referenced without a definition in this build.
 void _ZN16SkDashPathEffect4MakeE6SkSpanIKfEf() {}
-void _ZN17SkColorFilterPriv12MakeGaussianEv() {}
-void _ZN17SkTableMaskFilter20RegisterFlattenablesEv() {}
-void _ZN18SkCornerPathEffect20RegisterFlattenablesEv() {}
-void _ZN18SkEmbossMaskFilter10CreateProcER12SkReadBuffer() {}
-void _ZN18SkLine2DPathEffect20RegisterFlattenablesEv() {}
-void _ZN18SkPath1DPathEffect20RegisterFlattenablesEv() {}
-void _ZN18SkPath2DPathEffect20RegisterFlattenablesEv() {}
-void _ZN18SkShaderMaskFilter20RegisterFlattenablesEv() {}
-void _ZN20SkDiscretePathEffect20RegisterFlattenablesEv() {}
-void _ZN8SkTrimPE10CreateProcER12SkReadBuffer() {}
 
 }  // extern "C"
 

@@ -15,6 +15,8 @@ void ImageConverterContext::init() {
     SkCodecs::Register(SkJpegDecoder::Decoder());
     SkCodecs::Register(SkWebpDecoder::Decoder());
     SkCodecs::Register(SkGifDecoder::Decoder());
-    SkCodecs::Register(SkAvifDecoder::Decoder());
+    // Skia's public AVIF entry point is CrabbyAvif::Decoder(). This build
+    // implements that entry point with libavif (see SkAvifCodec.cpp).
+    SkCodecs::Register(SkAvifDecoder::CrabbyAvif::Decoder());
     SkCodecs::Register(SkBmpDecoder::Decoder());
 }
