@@ -24,7 +24,7 @@ program
   .option(
     "-s, --speed <number>",
     "encoding speed (0-10, for AVIF)",
-    parseInt,
+    (value) => parseInt(value, 10),
     6,
   )
   .option("-a, --animation", "maintain animation frames", false)
